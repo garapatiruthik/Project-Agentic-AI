@@ -1,0 +1,67 @@
+[
+  {
+    "name": "India temple trip on a budget",
+    "origin": "Delhi",
+    "destination": "Jaipur",
+    "start_date": "2027-01-10",
+    "end_date": "2027-01-13",
+    "budget": 60000,
+    "currency": "INR",
+    "travelers": 1,
+    "interests": ["temples", "history", "food"],
+    "accommodation_tier": "budget",
+    "work_hours_per_day": 0
+  },
+  {
+    "name": "Flexible Europe city break",
+    "origin": "London",
+    "destination": null,
+    "start_date": "2027-04-02",
+    "end_date": "2027-04-06",
+    "budget": 2500,
+    "currency": "EUR",
+    "travelers": 1,
+    "interests": ["europe", "food", "art"],
+    "accommodation_tier": "mid-range",
+    "work_hours_per_day": 0
+  },
+  {
+    "name": "Tokyo work and leisure",
+    "origin": "Singapore",
+    "destination": "Tokyo",
+    "start_date": "2027-06-08",
+    "end_date": "2027-06-11",
+    "budget": 240000,
+    "currency": "JPY",
+    "travelers": 1,
+    "interests": ["food", "history"],
+    "accommodation_tier": "mid-range",
+    "work_hours_per_day": 6
+  },
+  {
+    "name": "Family nature holiday",
+    "origin": "Osaka",
+    "destination": "Kyoto",
+    "start_date": "2027-08-01",
+    "end_date": "2027-08-05",
+    "budget": 250000,
+    "currency": "JPY",
+    "travelers": 4,
+    "interests": ["nature", "food"],
+    "accommodation_tier": "budget",
+    "work_hours_per_day": 0
+  },
+  {
+    "name": "Coastal food and shopping weekend",
+    "origin": "San Francisco",
+    "destination": "San Diego",
+    "start_date": "2027-09-17",
+    "end_date": "2027-09-20",
+    "budget": 2400,
+    "currency": "USD",
+    "travelers": 2,
+    "interests": ["food", "shopping"],
+    "accommodation_tier": "comfort",
+    "work_hours_per_day": 2
+  }
+]

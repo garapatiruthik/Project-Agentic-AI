@@ -1,5 +1,1 @@
-Groq
-langchain
-langgraph
-python-dotenv
-pydantic
+-e .[dev]
